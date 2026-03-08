@@ -1,0 +1,34 @@
+{
+  "name": "system-status-grid",
+  "version": "1.0.0",
+  "description": "Lightweight system monitoring dashboard for tracking API and service health",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . --single",
+    "preview": "npx serve . --listen 3000"
+  },
+  "keywords": [
+    "monitoring",
+    "dashboard",
+    "status",
+    "health-check",
+    "api-monitoring",
+    "system-monitoring",
+    "vanilla-js",
+    "single-file"
+  ],
+  "author": "Foundry AI Product Builder",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "homepage": ".",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ydp-chris/foundry-builds"
+  }
+}
